@@ -32,10 +32,10 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 ## Local setup
 
 1. Copy `.env.example` to `.env.local`.
-2. Set `BACKEND_URL` to your Django backend base URL (no trailing slash).
+2. Set `NEXT_PUBLIC_BACKEND_URL` to your Django backend base URL (no trailing slash).
 3. Run `npm install` and then `npm run dev`.
 
-`BACKEND_URL` must also be set in the Vercel project settings because `next.config.ts` rewrites are resolved at build time.
+`NEXT_PUBLIC_BACKEND_URL` must also be set in the Vercel project settings because `next.config.ts` rewrites are resolved at build time.
 
 ## Deploy on Vercel
 

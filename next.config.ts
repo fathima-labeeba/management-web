@@ -1,8 +1,5 @@
 import type { NextConfig } from "next";
-
-const backendUrl = (
-  process.env.BACKEND_URL ?? "http://localhost:8000"
-).replace(/\/+$/, "");
+import { BACKEND_URL } from "./lib/config";
 
 const nextConfig: NextConfig = {
   skipTrailingSlashRedirect: true,
@@ -10,11 +7,11 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/api/:path*/",
-        destination: `${backendUrl}/api/:path*/`,
+        destination: `${BACKEND_URL}/api/:path*/`,
       },
       {
         source: "/api/:path*",
-        destination: `${backendUrl}/api/:path*`,
+        destination: `${BACKEND_URL}/api/:path*`,
       },
     ];
   },

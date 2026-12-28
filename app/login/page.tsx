@@ -135,8 +135,8 @@ export default function LoginPage() {
                 {process.env.NODE_ENV !== "production" &&
                 (error.code === 404 || error.code === 500) ? (
                   <p className="text-caption text-text-muted">
-                    Check that BACKEND_URL in .env.local points to the Render
-                    server, then restart the dev server.
+                    Check that NEXT_PUBLIC_BACKEND_URL in .env.local points to
+                    the Render server, then restart the dev server.
                   </p>
                 ) : null}
               </div>
