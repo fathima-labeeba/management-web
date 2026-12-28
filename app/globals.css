@@ -1,26 +1,115 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@import "./tokens.css";
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-primary: var(--color-primary);
+  --color-primary-soft: var(--color-primary-soft);
+  --color-nav-active: var(--color-nav-active);
+  --color-background: var(--color-background);
+  --color-text-primary: var(--color-text-primary);
+  --color-text-muted: var(--color-text-muted);
+  --color-border: var(--color-border);
+  --color-on-primary: var(--color-on-primary);
+  --color-glow-a: var(--color-glow-a);
+  --color-glow-b: var(--color-glow-b);
+  --color-danger: var(--color-danger);
+  --color-pending-bg: var(--color-pending-bg);
+  --color-pending-text: var(--color-pending-text);
+  --color-in-review-bg: var(--color-in-review-bg);
+  --color-in-review-text: var(--color-in-review-text);
+  --color-resolved-bg: var(--color-resolved-bg);
+  --color-resolved-text: var(--color-resolved-text);
+  --color-sidebar-bg: var(--color-sidebar-bg);
+  --color-surface-subtle: var(--color-surface-subtle);
+  --color-badge-student-bg: var(--color-badge-student-bg);
+  --color-input-bg: var(--glass-input-bg);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --radius-button: var(--radius-button);
+  --radius-input: var(--radius-input);
+  --radius-card: var(--radius-card);
+  --radius-panel: var(--radius-panel);
+  --radius-tile: var(--radius-tile);
+  --radius-nav-item: var(--radius-nav-item);
+  --radius-pill: var(--radius-pill);
+
+  --spacing-1: var(--space-1);
+  --spacing-2: var(--space-2);
+  --spacing-3: var(--space-3);
+  --spacing-4: var(--space-4);
+  --spacing-5: var(--space-5);
+  --spacing-6: var(--space-6);
+  --spacing-8: var(--space-8);
+  --spacing-control: var(--control-height);
+  --spacing-topbar: var(--topbar-height);
+  --spacing-sidebar: var(--sidebar-width);
+  --spacing-sidebar-collapsed: var(--sidebar-collapsed-width);
+
+  --text-page-title: var(--text-page-title);
+  --text-welcome: var(--text-welcome);
+  --text-screen-title: var(--text-screen-title);
+  --text-section-title: var(--text-section-title);
+  --text-body: var(--text-body);
+  --text-small: var(--text-small);
+  --text-caption: var(--text-caption);
+  --text-stat-number: var(--text-stat-number);
+  --text-chip: var(--text-chip);
+
+  --shadow-card: var(--shadow-card);
+  --font-sans: var(--font-plus-jakarta), sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+}
+
+.app-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  background: linear-gradient(
+    var(--bg-gradient-angle),
+    var(--color-gradient-start),
+    var(--color-gradient-mid),
+    var(--color-gradient-end)
+  );
+}
+
+.app-bg::before,
+.app-bg::after {
+  content: "";
+  position: fixed;
+  border-radius: var(--radius-pill);
+  filter: blur(var(--glow-blur));
+  pointer-events: none;
+}
+
+.app-bg::before {
+  top: -40px;
+  right: -40px;
+  width: 280px;
+  height: 280px;
+  background: var(--color-glow-a);
+  opacity: var(--glow-a-opacity);
+}
+
+.app-bg::after {
+  top: 260px;
+  left: -60px;
+  width: 260px;
+  height: 260px;
+  background: var(--color-glow-b);
+  opacity: var(--glow-b-opacity);
+}
+
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: var(--glass-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
 }

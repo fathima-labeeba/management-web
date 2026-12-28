@@ -29,6 +29,14 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
+## Local setup
+
+1. Copy `.env.example` to `.env.local`.
+2. Set `BACKEND_URL` to your Django backend base URL (no trailing slash).
+3. Run `npm install` and then `npm run dev`.
+
+`BACKEND_URL` must also be set in the Vercel project settings because `next.config.ts` rewrites are resolved at build time.
+
 ## Deploy on Vercel
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.

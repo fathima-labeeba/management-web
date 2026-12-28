@@ -1,0 +1,87 @@
+:root {
+  /* Core brand & semantic colors (DESIGN.md sections 2 & 13) */
+  --color-primary: #1F5238;
+  --color-primary-soft: #DDE9E0;
+  --color-nav-active: #D3E1D8;
+  --color-background: #F6F8F6;
+  --color-text-primary: #0F2A1D;
+  --color-text-muted: #52695B;
+  --color-border: #DCE5DF;
+  --color-on-primary: #FFFFFF;
+  --color-glow-a: #3F8A62;
+  --color-glow-b: #7DB596;
+  --color-danger: #B42318;
+
+  /* Status chip colors */
+  --color-pending-bg: #F7E9C6;
+  --color-pending-text: #7A5A0B;
+  --color-in-review-bg: #D3E1D8;
+  --color-in-review-text: #1F5238;
+  --color-resolved-bg: #D6EFD9;
+  --color-resolved-text: #14532D;
+
+  /* Web surfaces (DESIGN.md section 13) */
+  --color-sidebar-bg: #EAF0EB;
+  --color-surface-subtle: #F3F7F4;
+  --color-badge-student-bg: #EEF3EF;
+
+  /* Background gradient & glow stops */
+  --color-gradient-start: #F6F8F6;
+  --color-gradient-mid: #EEF3EF;
+  --color-gradient-end: #DCE7DE;
+  --bg-gradient-angle: 160deg;
+  --glow-a-opacity: 0.30;
+  --glow-b-opacity: 0.35;
+  --glow-blur: 42px;
+
+  /* Radii */
+  --radius-button: 10px;
+  --radius-input: 12px;
+  --radius-card: 14px;
+  --radius-panel: 20px;
+  --radius-tile: 12px;
+  --radius-nav-item: 12px;
+  --radius-pill: 999px;
+
+  /* Shadow & glass surface (web) */
+  --shadow-card: 0 8px 24px rgba(31, 82, 56, 0.10);
+  --glass-bg: rgba(255, 255, 255, 0.80);
+  --glass-input-bg: rgba(255, 255, 255, 0.60);
+  --glass-blur: 16px;
+  --glass-border: 1px solid var(--color-border);
+
+  /* Spacing scale (4, 8, 12, 16, 20, 24, 32) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Type scale */
+  --text-page-title: 18px;
+  --weight-page-title: 600;
+  --text-welcome: 28px;
+  --weight-welcome: 600;
+  --text-screen-title: 22px;
+  --weight-screen-title: 700;
+  --text-section-title: 16px;
+  --weight-section-title: 600;
+  --text-body: 14px;
+  --text-small: 13px;
+  --text-caption: 12px;
+  --text-stat-number: 32px;
+  --weight-stat-number: 600;
+  --text-chip: 12px;
+  --weight-chip: 600;
+
+  /* Layout */
+  --sidebar-width: 240px;
+  --sidebar-collapsed-width: 72px;
+  --topbar-height: 72px;
+  --content-max-width: 1200px;
+  --content-padding-x: 32px;
+  --control-height: 40px;
+  --collapse-breakpoint: 1024px;
+}
